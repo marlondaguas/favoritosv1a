@@ -32,6 +32,7 @@ const sitesAlternos = [
     { name: "Colcan", url: "https://resultados.labcolcan.com/login.aspx?ReturnUrl=%2fBusquedaPaciente.aspx", image: "./IMG/app.png" },
     { name: "Unigastro", url: "https://unigastro.medhis.net/login/?next=/", image: "./IMG/app.png" },
     { name: "Pos Populi", url: "https://pospopuli.minsalud.gov.co/PospopuliWeb/paginas/home.aspx", image: "./IMG/app.png" },
+    { name: "Consulta RUI", url: "https://ventanillasocial.dnp.gov.co/", image: "./IMG/app.png" },
 ];
 
 const sitesSura = [
