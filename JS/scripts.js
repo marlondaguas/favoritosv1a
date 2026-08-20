@@ -11,6 +11,7 @@ const sitesV1a = [
     { name: "Viva Aprendiendo", url: "http://vivaaprendiendo.com.co", image: "./IMG/app.png" },
     { name: "Mi Portal", url: "https://miportalgh.com/", image: "./IMG/app.png" },
     { name: "Mesa De Servicios, Monta el ticket", url: "http://mesadeservicios.viva1a.com.co/glpi/", image: "./IMG/app.png" },
+    { name: "Centro de Servicios Compartidos CSC", url: "https://orbit.csc1a.com/glpi/index.php", image: "./IMG/app.png" },
     { name: "Asignacion Citas de Laboratorio", url: "https://appcita.viva1a.com.co:8051/laboratorio/agente", image: "./IMG/app.png" },
     { name: "Intranet", url: "http://intranet.viva1a.com.co/", image: "./IMG/app.png" },
     { name: "Listado Laboraorio", url: "http://intranet.viva1a.com.co/agendamiento/Login/Index?ReturnUrl=%2fagendamiento%2fAdmin", image: "./IMG/app.png" },
