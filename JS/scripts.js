@@ -44,6 +44,7 @@ const sitesSura = [
     { name: "Eventos Adversos Regional Norte", url: "https://forms.cloud.microsoft/r/5ctpshK0yP ", image: "./IMG/app.png" },
     { name: "CONTINGENCIA SURA", url: "https://seus.sura.com/idp/login/default?continueTo=https%3A%2F%2Fcontiatenpa.suramericana.com.co%2F&service=somossura", image: "./IMG/app.png" },
     { name: "Servicios Tecnologicos", url: "https://surasoporteti-dwp.onbmc.com/dwp/app/#/catalog", image: "./IMG/app.png" },
+    { name: "ENCUESTAS DE SATISFACCIÓN", url: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=S6q48XMM30ySUZubC9zVp3D_PAjXwOpBie0p4OIjTLRURENPUFRGREpVSFZGOTVaRE1RNkQzU0VHVCQlQCN0PWcu", image: "./IMG/app.png" },
 ];
 
 // Contenedor donde se agregarán los recuadros
